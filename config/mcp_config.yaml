@@ -1,0 +1,32 @@
+﻿server:
+  name: "moscow-history-pipeline"
+  version: "1.0.0"
+  description: "MCP сервер для генерации исторического контента о Москве"
+  port: 8000
+
+content:
+  daily_posts: 30
+  min_interval_minutes: 25
+  max_interval_minutes: 45
+  operating_hours:
+    start: "08:00"
+    end: "23:59"
+  
+  # Критерии отбора объектов
+  min_facts_required: 3
+  text_limits:
+    min_chars: 900
+    max_chars: 1000
+  
+  # Приоритеты для отбора
+  priorities:
+    - "Уникальные и малоизвестные истории"
+    - "Интересные истории, легенды, байки"
+    - "Исторические факты с датами"
+    - "Связь с известными личностями"
+    - "Архитектурные особенности"
+  
+  # Стили изображений
+  image_styles:
+    - "архитектурная акварель в духе Jean-Jacques Sempé"
+    - "Sempé + pastel illustration"
